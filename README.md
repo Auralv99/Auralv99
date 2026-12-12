@@ -1,17 +1,29 @@
-<h1 align="center">Hi 👋, I'm Suhyeon Kim</h1>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=auralv99&label=Profile%20views&color=0e75b6&style=flat" alt="auralv99" /> </p>
-
-- 📫 How to reach me **admin@datacache.app**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+<p align="right">
+  <img src="https://komarev.com/ghpvc/?username=auralv99&label=visitors&color=238636&style=flat-square" alt="Profile views" />
+  <a href="mailto:admin@datacache.app"><img src="https://img.shields.io/badge/contact-email-238636?style=flat-square" alt="Email" /></a>
+  <a href="https://github.com/Auralv99?tab=followers"><img src="https://img.shields.io/github/followers/Auralv99?label=followers&color=238636&style=flat-square" alt="Followers" /></a>
+  <img src="https://img.shields.io/github/last-commit/Auralv99/Auralv99?label=last%20update&color=238636&style=flat-square" alt="Last update" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+## `$ whoami`
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=auralv99&show_icons=true&locale=en&layout=compact" alt="auralv99" /></p>
+```python
+class SuhyeonKim:
+    email = "admin@datacache.app"
+    languages = ["Python", "TypeScript"]
+    mobile = ["Android"]
+    database = ["MySQL", "SQLite"]
+```
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=auralv99&show_icons=true&locale=en" alt="auralv99" /></p>
+## `$ ls ./stack`
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=auralv99&" alt="auralv99" /></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,ts,androidstudio,mysql,sqlite&theme=dark" alt="Python, TypeScript, Android, MySQL, SQLite" />
+</p>
+
+## `$ git log --stat`
+
+<p>
+  <img width="57%" align="top" src="https://github-readme-streak-stats.herokuapp.com/?user=auralv99&background=0D1117&border=30363D&stroke=30363D&ring=39D353&fire=39D353&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=39D353&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak" />
+  <img width="41%" align="top" src="https://github-stats-extended.vercel.app/api/top-langs?username=auralv99&layout=compact&bg_color=0D1117&border_color=30363D&title_color=39D353&text_color=C9D1D9" alt="Most used languages" />
+</p>
